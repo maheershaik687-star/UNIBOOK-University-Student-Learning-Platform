@@ -1,14 +1,5 @@
 # 🎓 UNIBOOK – University Examination & Learning Management Platform
 
-**A Smart University Learning, Examination, and Performance Management System**
-
-![Project](https://img.shields.io/badge/Project-UNIBOOK-purple)
-![Frontend](https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
-![Backend](https://img.shields.io/badge/Backend-Python%20Flask-blue)
-![Database](https://img.shields.io/badge/Database-PostgreSQL-blue)
-![Status](https://img.shields.io/badge/Status-Development-yellow)
-
----
 
 # 1. Project Overview
 
